@@ -1,18 +1,60 @@
 # Data Engineering Lab
 
-Proyecto didactico para implementar una arquitectura moderna de datos
+Proyecto didáctico para construir paso a paso una arquitectura moderna
+de ingeniería de datos.
 
-## Arquitectura genertal
+## Arquitectura general
 
-Fuentes -> python -> RAW -> STAGE -> dbt -> Data Warehouse -> Data Marts -> Power BI
+Excel / CSV / SQL Server
+        ↓
+Python
+        ↓
+RAW
+        ↓
+dbt
+        ↓
+Data Warehouse
+        ↓
+Data Marts
+        ↓
+Power BI
 
-## Tecnologias 
-- Docker
-- PostgreSQL
+Apache Airflow se utilizará para la orquestación del pipeline.
+
+Docker Compose se utilizará para desplegar la infraestructura.
+
+Git y GitHub se utilizarán para el control de versiones.
+
+## Tecnologías principales
+
 - Python
 - Pandas
-- SQLServer
+- SQL Server
+- PostgreSQL
+- dbt
 - Apache Airflow
-- Power BI 
-- Git HUB
+- Docker
+- Docker Compose
+- Power BI
+- Git
 - GitHub
+
+## Objetivos del laboratorio
+
+Implementar un pipeline que permita trabajar con:
+
+- diferentes fuentes de datos;
+- contratos estructurales;
+- datos faltantes;
+- conversiones de tipos;
+- registros rechazados;
+- logging;
+- trazabilidad;
+- cargas full;
+- cargas append;
+- cargas incrementales;
+- watermarks;
+- upserts;
+- Data Warehouse;
+- Data Marts;
+- orquestación.
